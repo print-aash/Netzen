@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="src/assets/iamge.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <title>Welcome-Netzen</title>
+  </head>
+  <body>
+<body>
+  <div class="container">
+    
+    <nav class="continer">
+      <div class="logo"></div>        
+        <ul id="nav-ul">
+        <li class="nav-li"><a href="info.html">About</a></li>
+        <li class="nav-li"><a href="info.html">Docs</a></li>
+        <li class="nav-li"><a href="info.html">Privacy</a></li>
+      </ul>
+    </nav>
+
+    <div id="app">
+      <h1>Welcome To Netzen Site</h1>
+      <p class="desc">
+  Test your internet speed in real time with Netzen. 
+  Get accurate download, upload, and latency results instantly with a clean and fast experience.
+</p>
+      <button id="button">Check Internet Speed</button>
+      <div id="data">
+        <ul id="server-data">
+          <li class="server-li" id="download">Download Speed: 00Mbps</li>
+          <li class="server-li" id="upload">Upload Speed: 00Mbps</li>
+          <li class="server-li" id="latency">Latency: 00Ms</li>
+        </ul>   
+      </div>
+      <div id="client-data"></div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2026 NetSpeed Tool. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Docs</a>
+        <a href="#">Privacy</a>
+      </div>
+      <p>Built by Aashu</p>
+    </footer>
+  </div>
+  <script type="module" defer src="/src/main.ts"></script>
+</body>
+</html>
