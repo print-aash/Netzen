@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netzen Info</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Manrope", sans-serif;
+        background: #f8f9fb;
+        color: #111;
+      }
+
+      /* NAVBAR */
+      .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 30px;
+        border-bottom: 1px solid #ddd;
+        background: white;
+        position: sticky;
+        top: 0;
+      }
+
+      .container ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+      }
+
+      .container a {
+        text-decoration: none;
+        color: black;
+        font-weight: 500;
+      }
+
+      .nav-li:hover {
+        border-bottom: 2px solid black;
+      }
+
+      /* CONTENT */
+      .content {
+        max-width: auto;
+        line-height: 5px;
+        margin: 50px auto;
+        padding: 20px;
+      }
+
+      .section {
+        margin-bottom: 50px;
+      }
+
+      .section h2 {
+        font-size: 26px;
+        margin-bottom: 10px;
+      }
+
+      .section p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #444;
+      }
+
+      /* CARD STYLE */
+
+      .footer {
+        padding: 20px;
+        text-align: center;
+        border-top: 1px solid #ccc;
+        font-size: 14px;
+      }
+
+      .footer-links {
+        margin: 10px 0;
+      }
+
+      .footer-links a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: black;
+      }
+
+      .footer-links a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="container">
+      <ul>
+        <li class="nav-li"><a href="index.html">Home</a></li>
+        <li class="nav-li"><a href="#about">About</a></li>
+        <li class="nav-li"><a href="#docs">Docs</a></li>
+        <li class="nav-li"><a href="#privacy">Privacy</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <!-- ABOUT -->
+      <div class="section card" id="about">
+        <h2>About</h2>
+        <p>
+          Netzen is a modern, lightweight internet speed testing platform built
+          to deliver fast and reliable results in real time. It is designed with
+          a clean and minimal interface so that users can easily check their
+          network performance without distractions. Our goal is to provide a
+          smooth and accurate experience by using optimized testing methods.
+          Whether you're checking download speed, upload speed, or latency,
+          Netzen ensures consistent performance across devices. This project is
+          built with simplicity in mind, making it accessible for everyone—from
+          casual users to developers who want quick network insights.
+        </p>
+      </div>
+
+      <!-- DOCS -->
+      <div class="section card" id="docs">
+        <h2>Documentation</h2>
+        <p>
+          Using Netzen is simple and straightforward. Click the "Start Test"
+          button to begin measuring your internet performance. The system will
+          automatically analyze your connection and provide real-time results.
+          The test includes:
+          <br />• Download Speed – Measures how fast data is received from the
+          internet. <br />• Upload Speed – Measures how fast data is sent to the
+          internet. <br />• Latency (Ping) – Measures the delay between your
+          device and the server. Results are displayed instantly once the test
+          is completed. For the most accurate results, ensure that no heavy
+          downloads or background applications are running during the test.
+        </p>
+      </div>
+
+      <!-- PRIVACY -->
+      <div class="section card" id="privacy">
+        <h2>Privacy Policy</h2>
+        <p>
+          At Netzen, we respect your privacy and are committed to protecting
+          your data. We do not collect, store, or share any personal information
+          from users. All speed tests are performed securely and anonymously.
+          The data generated during the test is used only to calculate your
+          network performance and is not saved on any server. We do not use
+          tracking systems, cookies for personal identification, or third-party
+          data sharing mechanisms. Your usage remains completely private. By
+          using Netzen, you agree to a safe and transparent experience with no
+          hidden data collection practices.
+        </p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2026 Netzen. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="info.html">About</a>
+        <a href="info.html">Docs</a>
+        <a href="info.html">Privacy</a>
+      </div>
+      <p>Built by Aashu</p>
+    </footer>
+  </body>
+</html>
